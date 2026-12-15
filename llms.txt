@@ -1,0 +1,26 @@
+# Fair Fly Travel and Tours
+
+> Fair Fly Travel and Tours is a travel agency based in Dubai, United Arab Emirates. It helps UAE residents and visitors with international flight bookings, tailored holiday packages, and visa application assistance for Schengen, UK, US, UAE tourist/visit and other tourist visas. Contact: WhatsApp or phone +971 55 311 2616, email info@fairflyglobal.com. Website: https://fairflyglobal.com
+
+Key facts:
+- Business name: Fair Fly Travel and Tours (also "Fair Fly")
+- Location: Dubai, United Arab Emirates
+- Services: flights, holiday packages, visa assistance
+- WhatsApp / phone: +971 55 311 2616 (https://api.whatsapp.com/send?phone=971553112616)
+- Email: info@fairflyglobal.com
+- Fair Fly gives application guidance and support only. Visa decisions are made by embassies, consulates and immigration authorities; no approval or processing time is guaranteed.
+- Prices are quoted per trip; the website does not publish fixed prices.
+
+## Main page sections
+
+- [Flights](https://fairflyglobal.com/#flights): request a personal flight quote from Dubai, Abu Dhabi or Sharjah
+- [Destinations](https://fairflyglobal.com/#destinations): The Maldives, Swiss Alps, Kyoto & Tokyo, Paris, London, Bali, Singapore, Istanbul & Cappadocia, Thailand, Dubai, Venice & Rome, Santorini & the Cyclades, Muscat & beyond
+- [Visa services](https://fairflyglobal.com/#visa): UAE Tourist Visa, UAE Visit Visa, Schengen Visa, UK Visa, US Visa, International Tourist Visas
+- [Holiday packages](https://fairflyglobal.com/#packages): Luxury Escapes, Honeymoon Journeys, Family Holidays, Adventure Travel, International City Breaks, Custom Experiences
+- [Travel & visa guide](https://fairflyglobal.com/#guide): how to apply for visas from the UAE, Schengen, UK, US, UAE visit visas, flights and packages
+- [FAQ](https://fairflyglobal.com/#faq): common questions and answers
+- [Contact](https://fairflyglobal.com/#contact): WhatsApp, phone, email and enquiry form
+
+## Optional
+
+- [Full text for AI assistants](https://fairflyglobal.com/llms-full.txt): the complete guide and FAQ in plain text
